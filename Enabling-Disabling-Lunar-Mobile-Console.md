@@ -1,20 +1,25 @@
 #Enabling/Disabling Lunar Mobile Console
 
+
 ## Table of Contents
-- [How to enable/disable](#how-to-enabledisable)
+- [Usage](#usage)
   - [Editor menu](#editor-menu)
   - [Command line](#command-line)
+  - [Shell scripts](#shell-scripts)
+- [Platform-Specific](#platform-specific)
+  - [iOS]()
+  - [Android]()
 
-## How to enable/disable
+## Usage
 You can enable/disable the plugin in Unity editor or from the command line.
 
-###Editor menu:
+###Editor menu
 - To disable:  
   Window ▶ Lunar Mobile Console ▶ Disable
 - To re-enable:  
   Window ▶ Lunar Mobile Console ▶ Enable
   
-###Command line:
+###Command line
 - To disable:  
   ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsolePluginInternal.Installer.DisablePlugin```
 - To enable:  
@@ -25,4 +30,12 @@ You can enable/disable the plugin in Unity editor or from the command line.
 - Windows: ```c:\Program Files\Unity\Editor\Unity.exe```
 - Linux: _TBD_
 
-When disabled, the plugin files and resources would NOT appear in the generated native application.
+###Shell scripts
+// TBD
+
+
+
+##Platform-Specific
+##iOS
+
+##Android
