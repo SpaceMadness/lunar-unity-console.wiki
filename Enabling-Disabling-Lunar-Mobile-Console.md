@@ -1,22 +1,22 @@
 ## Table of Contents
-- [Usage](#usage)
-  - [Editor menu](#editor-menu)
-  - [Command line](#command-line)
-  - [Shell scripts](#shell-scripts)
+- [Enabling/Disabling plugin](#enablingdisabling-plugin)
+  - [From Editor menu](#from-editor-menu)
+  - [From Command line](#from-command-line)
+  - [From Shell scripts](#from-shell-scripts)
 - [Platform-Specific](#platform-specific)
   - [iOS]()
   - [Android]()
 
-## Usage
+## Enabling/Disabling plugin
 You can enable/disable the plugin in Unity editor or from the command line.
 
-###Editor menu
+###From Editor menu
 - To disable:  
   Window ▶ Lunar Mobile Console ▶ Disable
-- To re-enable:  
+- To enable:  
   Window ▶ Lunar Mobile Console ▶ Enable
   
-###Command line
+###From Command line
 - To disable:  
   ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsolePluginInternal.Installer.DisablePlugin```
 - To enable:  
@@ -27,10 +27,8 @@ You can enable/disable the plugin in Unity editor or from the command line.
 - Windows: ```c:\Program Files\Unity\Editor\Unity.exe```
 - Linux: _TBD_
 
-###Shell scripts
-// TBD
-
-
+###From Shell scripts
+// TBD: check `Assets/LunarConsole/Editor/Automation` directory
 
 ##Platform-Specific
 ##iOS
