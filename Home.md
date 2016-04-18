@@ -2,4 +2,4 @@ Welcome to the Lunar Console wiki!
 
 ## Topics
 
-* [[Enabling/Disabling Plugin in Depth]]
+* [[What happens when I enable/disable the plugin?]]
