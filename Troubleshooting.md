@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Could not load file or assembly 'GooglePlayServices' or one of its dependencies](#filenotfoundexception-could-not-load-file-or-assembly-googleplayservices-or-one-of-its-dependencies-the-system-cannot-find-the-file-specified)
 - [Swipe gesture does not open the console](#swipe-gesture-does-not-open-the-console)
+- [Unable to merge android manifests](#unable-to-merge-android-manifests)
 
 ### FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified.
 This error message occurs when using [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity). It's a known Google Play Games bug and does not affect Lunar Mobile Console or any other plugins.
@@ -11,3 +12,6 @@ This error message occurs when using [Google Play Games plugin for Unity](https:
 - Make sure that the plugin is properly installed and initialized.
 - Check the application output to see any exception (using [Android LogCat](http://developer.android.com/tools/debugging/debugging-log.html) or [Xcode Device Console](https://developer.apple.com/library/ios/qa/qa1747/_index.html)).
 - **Android only**: make sure you use `UnityPlayerActivity` instead of `UnityPlayerNativeActivity`. See [forum discussion](http://forum.unity3d.com/threads/lunar-mobile-console-high-performance-unity-ios-android-logger-built-with-native-platform-ui.347650/page-2#post-2396950) for more details.
+
+## Unable to merge android manifests
+**Android only**: Search for all `AndroidManifest.xml` files in your Assets folder. Open these files and you need to have the same number for `minSdkVersion` and the same number for `targetSdkVersion` for all files.
