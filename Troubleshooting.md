@@ -2,6 +2,7 @@
 - [Could not load file or assembly 'GooglePlayServices' or one of its dependencies](#filenotfoundexception-could-not-load-file-or-assembly-googleplayservices-or-one-of-its-dependencies-the-system-cannot-find-the-file-specified)
 - [Swipe gesture does not open the console](#swipe-gesture-does-not-open-the-console)
 - [Unable to merge android manifests](#unable-to-merge-android-manifests)
+- [I'm using swipe down with two fingers already in my game](#im-using-swipe-down-with-two-fingers-already-in-my-game)
 
 ### FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified.
 This error message occurs when using [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity). It's a known Google Play Games bug and does not affect Lunar Mobile Console or any other plugins.
@@ -15,3 +16,6 @@ This error message occurs when using [Google Play Games plugin for Unity](https:
 
 ## Unable to merge android manifests
 **Android only**: Search for all `AndroidManifest.xml` files in your Assets folder. Open these files and you need to have the same number for `minSdkVersion` and the same number for `targetSdkVersion` for all files.
+
+## I'm using swipe down with two fingers already in my game
+Disable touch gesture in the plugin script settings and use API calls to open/close the console. See [Usage](https://github.com/SpaceMadness/lunar-unity-console#usage) for details.
