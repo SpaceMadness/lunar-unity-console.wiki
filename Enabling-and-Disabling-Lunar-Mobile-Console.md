@@ -4,8 +4,8 @@
   - [From Command line](#from-command-line)
   - [From Shell scripts](#from-shell-scripts)
 - [Platform-Specific](#platform-specific)
-  - [iOS]()
-  - [Android]()
+  - [iOS](#ios)
+  - [Android](#android)
 
 ## Enabling/Disabling plugin
 You can enable/disable the plugin in Unity editor or from the command line.
