@@ -1,0 +1,1 @@
+### Love using the plugin? Please, [rate and review](http://answers.unity3d.com/questions/149360/how-to-rate-or-review-an-asset-store-item.html) on the Asset Store!
