@@ -12,6 +12,14 @@ Please, follow these "prep" steps before requesting a technical support:
 - Create a new Unity project and check if the plugin works on your device.
 - **Android only**: remove your custom AndroidManifest.xml file and check if it resolves the issue.
 
+Add the following info when reporting an issue:
+- iOS/Android version
+- Device model
+- Unity version
+- Host OS version
+- The list of the 3rd party plugins you use in the project
+- **iOS only**: Xcode version
+
 ### FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified.
 This error message occurs when using [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity). It's a known Google Play Games bug and does not affect Lunar Mobile Console or any other plugins.
 - [Github issue ticket](https://github.com/playgameservices/play-games-plugin-for-unity/issues/1087)
