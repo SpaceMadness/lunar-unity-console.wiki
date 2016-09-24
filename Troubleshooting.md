@@ -9,7 +9,10 @@
 
 ### Before you start
 Please, follow these "prep" steps before requesting a technical support:
-- Completely remove the plugin and import it again from the Asset Store.
+- Re-install the plugin:
+  - Remove ```Assets/LunarConsole``` and ```Assets/Plugins/Android/LunarConsole``` folder from the project.
+  - Import the latest plugin version from the Asset Store: [https://www.assetstore.unity3d.com/en/#!/content/43800](https://www.assetstore.unity3d.com/en/#!/content/43800)
+  - Make a "clean" build.
 - Create a new Unity project and check if the plugin works on your device.
 - **Android only**: remove your custom AndroidManifest.xml file and check if it resolves the issue.
 
