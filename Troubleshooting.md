@@ -4,6 +4,7 @@
 - [Swipe gesture does not open the console](#swipe-gesture-does-not-open-the-console)
 - [Android: Unable to merge android manifests](#android-unable-to-merge-android-manifests)
 - [Android: Duplicate file drawable-hdpi-v4 and drawable-hdpi](#android-duplicate-file-drawable-hdpi-v4-and-drawable-hdpi)
+- [Android: major version 52 is newer than 51, the highest major version supported by this compiler](#android-major-version-52-is-newer-than-51-the-highest-major-version-supported-by-this-compiler)  
 - [I'm using swipe down with two fingers already in my game](#im-using-swipe-down-with-two-fingers-already-in-my-game)
 - [Something is terribly wrong and I don't know what to do](#something-is-terribly-wrong-and-i-dont-know-what-to-do)
 
@@ -39,6 +40,10 @@ This error message occurs when using [Google Play Games plugin for Unity](https:
 
 ## Android: Duplicate file drawable-hdpi-v4 and drawable-hdpi
 **Android only**: This issue may occur if you're updating from v0.4.x to v0.5.0+. Fix: remove ```Assets/LunarConsole``` and ```Assets/Plugins/Android/LunarConsole``` folders and import the plugin again.
+
+## Android: major version 52 is newer than 51, the highest major version supported by this compiler
+- Download and install Oracle JDK 8: [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+- Select the new JDK location in Unity Preferences: [https://docs.unity3d.com/Manual/Preferences.html](https://docs.unity3d.com/Manual/Preferences.html)
 
 ## I'm using swipe down with two fingers already in my game
 Disable touch gesture in the plugin script settings and use API calls to open/close the console. See [Usage](https://github.com/SpaceMadness/lunar-unity-console#usage) for details.
