@@ -18,6 +18,7 @@ Please, follow these "prep" steps before requesting a technical support:
 - **Android only**: remove your custom AndroidManifest.xml file and check if it resolves the issue.
 
 Add the following info when reporting an issue:
+- Scripting Backend (Mono/IL2CPP/.NET)
 - iOS/Android version
 - Device model
 - Unity version
