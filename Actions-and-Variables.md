@@ -5,6 +5,9 @@
 - [Variables](#variables)
 
 ## Actions
+'Actions' provide a quick and easy way to execute arbitrary methods from Lunar Mobile Console.  
+[![quick actions](https://cloud.githubusercontent.com/assets/786644/22051862/10918e3c-dcfb-11e6-8e32-e6c14d991d37.png)](https://youtu.be/ewK_SYtvxEA)
+
 ### Using actions API
 You can register/unregister actions using the following API calls:
 - ```LunarConsole.RegisterAction(name, callback)``` - registers action with name and callback
