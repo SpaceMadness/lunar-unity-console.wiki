@@ -27,9 +27,9 @@ public class TestActions : MonoBehaviour
 {
     void Start()
     {
-        LunarConsole.RegisterAction("Action-1", Action1);
-        LunarConsole.RegisterAction("Action-2", Action2);
-        LunarConsole.RegisterAction("Action-3", Action3);
+        LunarConsole.RegisterAction("My Action 1", Action1);
+        LunarConsole.RegisterAction("My Action 2", Action2);
+        LunarConsole.RegisterAction("My Action 3", Action3);
     }
 
     void OnDestroy()
@@ -53,7 +53,7 @@ public class TestActions : MonoBehaviour
     }
 }
 ```
-<img width=320 src="https://cloud.githubusercontent.com/assets/786644/22051292/b403ab2c-dcf6-11e6-9f61-9e71363f0fba.png"/>
+<img width=320 src="https://cloud.githubusercontent.com/assets/786644/22536723/d2c78a10-e8b8-11e6-8219-c34619300486.PNG"/>
 
 ### Using LunarConsoleActions component
 - Select a ```GameObject``` from your scene and add ```Lunar Console Actions``` component to it:  
