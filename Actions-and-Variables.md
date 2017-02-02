@@ -3,6 +3,9 @@
   - [Using actions API](#using-actions-api)
   - [Using LunarConsoleActions component](#using-lunarconsoleactions-component)
 - [Variables](#variables)
+  - [Defining Variables](#defining-variables)
+  - [Using Variables](#using-variables)
+  - [Listening For Variable Changes](#listening-for-variable-changes)
 
 ## Actions
 'Actions' provide a quick and easy way to execute arbitrary methods with Lunar Mobile Console.  
@@ -50,7 +53,7 @@ public class TestActions : MonoBehaviour
     }
 }
 ```
-<img width=540 src="https://cloud.githubusercontent.com/assets/786644/22051292/b403ab2c-dcf6-11e6-9f61-9e71363f0fba.png" />
+<img width=320 src="https://cloud.githubusercontent.com/assets/786644/22051292/b403ab2c-dcf6-11e6-9f61-9e71363f0fba.png"/>
 
 ### Using LunarConsoleActions component
 - Select a ```GameObject``` from your scene and add ```Lunar Console Actions``` component to it:  
@@ -60,4 +63,58 @@ public class TestActions : MonoBehaviour
 - Use ```Dont Destroy On Load``` checkbox to keep actions between scene loading
 
 ## Variables
-_TBD_
+
+Config variable (cvar) represents a value you can change from the console window while running your game on a mobile device.  
+
+[![variables](https://cloud.githubusercontent.com/assets/786644/22536497/0511b01a-e8b7-11e6-8486-53a601de6484.png)](https://youtu.be/j1XdmPtzNFo)
+
+### Defining variables
+  
+It's recommended to keep all your config variables in a single file: `Scripts/Variables.cs`
+```
+using LunarConsolePlugin;
+
+[CVarContainer]
+public static class Variables
+{
+    public static readonly CVar myBool = new CVar("My boolean value", true);
+    public static readonly CVar myFloat = new CVar("My float value", 3.14f);
+    public static readonly CVar myInt = new CVar("My integer value", 10);
+    public static readonly CVar myString = new CVar("My string value", "Test");
+}
+```
+Result:  
+<img src="https://cloud.githubusercontent.com/assets/786644/22536259/3feb72b8-e8b5-11e6-9a8a-6a80d9bc4d9a.PNG" width=320/>
+
+**IMPORTANT:** Don't forget to add `CVarContainer` attribute to the class.
+
+### Using Variables
+You can use the value of a variable with an implicit casts:
+```
+// implicit cast to bool
+if (Variables.myBool)
+{
+    ...
+}
+
+// implicit cast to int
+int intValue = 10 * Variables.myInt;
+
+// implicit cast to float
+float intValue = 2 * Variables.myFloat;
+
+// implicit cast to string
+string value = "My value: " + Variables.myString;
+```
+
+### Listening For Variable Changes
+You can register delegates and get notified whenever the value is changed:
+```
+myVar.AddDelegate((value) => {
+	Debug.Log("New value is " + value);
+});
+```
+Don't forget to remove the delegate to avoid memory leaks (would be changed to weak references in the future)
+```
+myVar.RemoveDelegates(target);
+```
