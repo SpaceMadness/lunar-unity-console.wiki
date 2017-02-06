@@ -50,4 +50,4 @@ This error message occurs when using [Google Play Games plugin for Unity](https:
 Disable touch gesture in the plugin script settings and use API calls to open/close the console. See [Usage](https://github.com/SpaceMadness/lunar-unity-console#usage) for details.
 
 ## Something is terribly wrong and I don't know what to do
-Please, post your question on the official forum [thread](http://forum.unity3d.com/threads/lunar-mobile-console-high-performance-unity-ios-android-logger-built-with-native-platform-ui.347650/) or send e-mail to [lunar.plugin@gmail.com](mailto:lunar.plugin@gmail.com). Most inquiries are resolved in a couple of hours!
+Please, post your question on the official forum [thread](http://forum.unity3d.com/threads/lunar-mobile-console-high-performance-unity-ios-android-logger-built-with-native-platform-ui.347650/), open a [ticket](https://github.com/SpaceMadness/lunar-unity-console/issues) or send e-mail to [lunar.plugin@gmail.com](mailto:lunar.plugin@gmail.com). Most inquiries are resolved in a couple of hours!
