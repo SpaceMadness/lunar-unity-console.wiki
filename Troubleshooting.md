@@ -1,5 +1,6 @@
 ## Table of Contents
 - [Before you start](#before-you-start)
+- [Unity Editor hangs or crashes after I add Lunar Mobile Console](#unity-editor-hangs-or-crashes-after-i-add-lunar-mobile-console)
 - [Could not load file or assembly 'GooglePlayServices' or one of its dependencies](#filenotfoundexception-could-not-load-file-or-assembly-googleplayservices-or-one-of-its-dependencies-the-system-cannot-find-the-file-specified)
 - [Swipe gesture does not open the console](#swipe-gesture-does-not-open-the-console)
 - [Android: Unable to merge android manifests](#android-unable-to-merge-android-manifests)
@@ -25,6 +26,35 @@ Add the following info when reporting an issue:
 - Host OS version
 - The list of the 3rd party plugins you use in the project
 - **iOS only**: Xcode version
+
+### Unity Editor hangs or crashes after I add Lunar Mobile Console
+Remove Unity temp files and re-open the project:  
+- If you're using `git` run the following command from the project's root (**make sure to commit all your changes before doing that**):  
+  ```git clean -x -f -d```
+- If you're not using `git` remove the following files:
+  ```
+  /Library
+  /Temp
+  /Obj
+  /Build
+  /Builds/
+  
+  /.vs
+  
+  ExportedObj/
+  .consulo/
+  *.csproj
+  *.unityproj
+  *.sln
+  *.suo
+  *.tmp
+  *.user
+  *.userprefs
+  *.pidb
+  *.booproj
+  *.svd
+  *.pdb
+  ```
 
 ### FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified.
 This error message occurs when using [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity). It's a known Google Play Games bug and does not affect Lunar Mobile Console or any other plugins.
