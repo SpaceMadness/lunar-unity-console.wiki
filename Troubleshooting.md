@@ -3,6 +3,7 @@
 - [Android](#android)
   - [Unable to merge android manifests](#unable-to-merge-android-manifests)
   - [Major version 52 is newer than 51, the highest major version supported by this compiler](#major-version-52-is-newer-than-51-the-highest-major-version-supported-by-this-compiler)
+  - [Swipe gesture does not open the console on Android but works on iOS](#swipe-gesture-does-not-open-the-console-on-android-but-works-on-ios)
   - [Duplicate file drawable-hdpi-v4 and drawable-hdpi](#duplicate-file-drawable-hdpi-v4-and-drawable-hdpi)
   - [FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified](#filenotfoundexception-could-not-load-file-or-assembly-googleplayservices-or-one-of-its-dependencies-the-system-cannot-find-the-file-specified)
 - [Unity Editor](#unity-editor)
@@ -39,6 +40,10 @@ Search for all `AndroidManifest.xml` files in your Assets folder. Open these fil
 ### Major version 52 is newer than 51, the highest major version supported by this compiler
 - Download and install Oracle JDK 8: [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 - Select the new JDK location in Unity Preferences: [https://docs.unity3d.com/Manual/Preferences.html](https://docs.unity3d.com/Manual/Preferences.html)
+
+### Swipe gesture does not open the console on Android but works on iOS
+Disable and re-enable the plugin (in order to update `Plugins/Android/LunarConsole` directory). For more info see the following guide:
+- [Enabling and Disabling Lunar Mobile Console](https://github.com/SpaceMadness/lunar-unity-console/wiki/Enabling-and-Disabling-Lunar-Mobile-Console)
 
 ### Duplicate file drawable-hdpi-v4 and drawable-hdpi
 This issue may occur if you're updating from v0.4.x to v0.5.0+. Fix: remove ```Assets/LunarConsole``` and ```Assets/Plugins/Android/LunarConsole``` folders and import the plugin again.
