@@ -7,6 +7,8 @@
 - [Android: Duplicate file drawable-hdpi-v4 and drawable-hdpi](#android-duplicate-file-drawable-hdpi-v4-and-drawable-hdpi)
 - [Android: major version 52 is newer than 51, the highest major version supported by this compiler](#android-major-version-52-is-newer-than-51-the-highest-major-version-supported-by-this-compiler)  
 - [I'm using swipe down with two fingers already in my game](#im-using-swipe-down-with-two-fingers-already-in-my-game)
+- [Unity Cloud Build Errors](#unity-cloud-build-errors)
+  - [\[Unity\] error CS2001: Source File \`Assets/LunarConsole/\*\*/*.cs\` could not be found](#unity-error-cs2001-source-file-assetslunarconsolecs-could-not-be-found)
 - [Something is terribly wrong and I don't know what to do](#something-is-terribly-wrong-and-i-dont-know-what-to-do)
 
 ### Before you start
@@ -78,6 +80,11 @@ This error message occurs when using [Google Play Games plugin for Unity](https:
 
 ## I'm using swipe down with two fingers already in my game
 Disable touch gesture in the plugin script settings and use API calls to open/close the console. See [Usage](https://github.com/SpaceMadness/lunar-unity-console#usage) for details.
+
+## Unity Cloud Build Errors
+### \[Unity\] error CS2001: Source File \`Assets/LunarConsole/\*\*/*.cs\` could not be found
+There're might be some "leftover" files from the previous plugin versions. Performing `Clean Build All` usually fixes that.  
+![Clean Build All](https://cloud.githubusercontent.com/assets/786644/22991770/48255ada-f372-11e6-961b-eb3f49244a16.png)
 
 ## Something is terribly wrong and I don't know what to do
 Please, post your question on the official forum [thread](http://forum.unity3d.com/threads/lunar-mobile-console-high-performance-unity-ios-android-logger-built-with-native-platform-ui.347650/), open a [ticket](https://github.com/SpaceMadness/lunar-unity-console/issues) or send e-mail to [lunar.plugin@gmail.com](mailto:lunar.plugin@gmail.com). Most inquiries are resolved in a couple of hours!
