@@ -6,6 +6,8 @@
   - [Swipe gesture does not open the console on Android but works on iOS](#swipe-gesture-does-not-open-the-console-on-android-but-works-on-ios)
   - [Duplicate file drawable-hdpi-v4 and drawable-hdpi](#duplicate-file-drawable-hdpi-v4-and-drawable-hdpi)
   - [FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified](#filenotfoundexception-could-not-load-file-or-assembly-googleplayservices-or-one-of-its-dependencies-the-system-cannot-find-the-file-specified)
+- [iOS](#ios)
+  - [\[Xcode\] 'Duplicate interface declaration for class' or 'Property has a previous declaration'](#xcode-duplicate-interface-declaration-for-class-or-property-has-a-previous-declaration)
 - [Unity Editor](#unity-editor)
   - [Unity Editor hangs or crashes after I add Lunar Mobile Console](#unity-editor-hangs-or-crashes-after-i-add-lunar-mobile-console)
 - [Unity Cloud Build](#unity-cloud-build)
@@ -52,6 +54,11 @@ This issue may occur if you're updating from v0.4.x to v0.5.0+. Fix: remove ```A
 This error message occurs when using [Google Play Games plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity). It's a known Google Play Games bug and does not affect Lunar Mobile Console or any other plugins.
 - [Github issue ticket](https://github.com/playgameservices/play-games-plugin-for-unity/issues/1087)
 - [Forum discussion](http://forum.unity3d.com/threads/lunar-mobile-console-high-performance-unity-ios-android-logger-built-with-native-platform-ui.347650/page-2#post-2601017)
+
+## iOS
+### \[Xcode\] 'Duplicate interface declaration for class' or 'Property has a previous declaration'
+Remove the generated Xcode project and build iOS target again (or simply replace the project on export):    
+<img width="404" src="https://cloud.githubusercontent.com/assets/786644/18031143/985708a4-6c87-11e6-995a-69073b6eff6b.png">
 
 ## Unity Editor
 
