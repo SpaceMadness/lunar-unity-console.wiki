@@ -1,6 +1,6 @@
 ### Public API List:
 - `LunarConsolePlugin.LunarConsole.Show()` - Shows the console on top of everything. Does nothing if current platform is not supported or if the plugin is not initialized.
-- `LunarConsolePlugin.LunarConsole.Hide()` - Hides the console. Does nothing if platform is not supported or if plugin is not initialized. Does nothing if current platform is not supported or if the plugin is not initialized.
+- `LunarConsolePlugin.LunarConsole.Hide()` - Hides the console. Does nothing if platform is not supported or if plugin is not initialized.
 - `LunarConsolePlugin.LunarConsole.Clear()` - Clears log messages. Does nothing if platform is not supported or if plugin is not initialized.
 - `LunarConsolePlugin.LunarConsole.onConsoleOpened { get; set; }` - Callback method to be called when the console is opened. You can pause your game here.
 - `LunarConsolePlugin.LunarConsole.onConsoleClosed { get; set; }` - Callback method to be called when the console is closed. You can un-pause your game here.
