@@ -56,10 +56,13 @@ public class TestActions : MonoBehaviour
 <img width=320 src="https://cloud.githubusercontent.com/assets/786644/22536723/d2c78a10-e8b8-11e6-8219-c34619300486.PNG"/>
 
 ### Using LunarConsoleActions component
+
 - Select a ```GameObject``` from your scene and add ```Lunar Console Actions``` component to it:  
 <img width=231 src="https://cloud.githubusercontent.com/assets/786644/22051500/7c500fd4-dcf8-11e6-86ea-cba749fba65e.png" />
+
 - Use ```Add``` and ```Remove``` buttons to register and unregister actions:  
 <img width=339 src="https://cloud.githubusercontent.com/assets/786644/22051739/2629078a-dcfa-11e6-971a-f990110dddeb.png" />
+
 - Use ```Dont Destroy On Load``` checkbox to keep actions between scene loading
 
 ## Variables
