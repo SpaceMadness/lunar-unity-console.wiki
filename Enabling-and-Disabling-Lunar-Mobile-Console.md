@@ -10,13 +10,13 @@
 ## Enabling/Disabling plugin
 You can enable/disable the plugin in Unity editor or from the command line.
 
-###From Editor menu
+### From Editor menu
 - To disable:  
   Window ▶ Lunar Mobile Console ▶ Disable
 - To enable:  
   Window ▶ Lunar Mobile Console ▶ Enable
-  
-###From Command line
+
+### From Command line
 - To disable:  
   ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsolePluginInternal.Installer.DisablePlugin```
 - To enable:  
@@ -27,11 +27,12 @@ You can enable/disable the plugin in Unity editor or from the command line.
 - Windows: ```c:\Program Files\Unity\Editor\Unity.exe```
 - Linux: _TBD_
 
-###From Shell scripts
+### From Shell scripts
 // TBD: check `Assets/LunarConsole/Editor/Automation` directory
 
-##Platform-Specific
-##iOS
+## Platform-Specific
+
+## iOS
 - If **enabled**: the plugin source files would be injected into the generated Xcode project on a post build step.  
 <img width="260" src="https://cloud.githubusercontent.com/assets/786644/14593542/6a8e6354-04e0-11e6-9372-501ab7e106cf.png">
 - If **disabled**: the generated Xcode project would remain unchanged.  
@@ -41,7 +42,7 @@ You can enable/disable the plugin in Unity editor or from the command line.
 
 <img width="404" src="https://cloud.githubusercontent.com/assets/786644/18031143/985708a4-6c87-11e6-995a-69073b6eff6b.png">
 
-##Android
+## Android
 Working with Android is a bit tricky since Unity does not generate any intermediate projects (or at least no one uses this option). Toggling between **enabled** and **disabled** state will modify your project's `Plugins` directory.  
 - If **enabled**: the plugin source files would be imported into `Assets/Plugins/Android/LunarConsole` directory (you can safely add it into 'ignored' files in your version control system).  
 <img width="498" src="https://cloud.githubusercontent.com/assets/786644/14593837/6ca7c29e-04e4-11e6-9413-14714cd5a21c.png">
