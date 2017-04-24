@@ -35,6 +35,7 @@ You can enable/disable the plugin in Unity editor or from the command line.
 ## iOS
 - If **enabled**: the plugin source files would be injected into the generated Xcode project on a post build step.  
 <img width="260" src="https://cloud.githubusercontent.com/assets/786644/14593542/6a8e6354-04e0-11e6-9372-501ab7e106cf.png">
+
 - If **disabled**: the generated Xcode project would remain unchanged.  
 <img width="260" src="https://cloud.githubusercontent.com/assets/786644/14593541/6a8e44a0-04e0-11e6-9278-24422215fbe3.png">  
 
@@ -46,5 +47,6 @@ You can enable/disable the plugin in Unity editor or from the command line.
 Working with Android is a bit tricky since Unity does not generate any intermediate projects (or at least no one uses this option). Toggling between **enabled** and **disabled** state will modify your project's `Plugins` directory.  
 - If **enabled**: the plugin source files would be imported into `Assets/Plugins/Android/LunarConsole` directory (you can safely add it into 'ignored' files in your version control system).  
 <img width="498" src="https://cloud.githubusercontent.com/assets/786644/14593837/6ca7c29e-04e4-11e6-9413-14714cd5a21c.png">
+
 - If **disabled**: the imported files will be automatically removed.  
 <img width="498" src="https://cloud.githubusercontent.com/assets/786644/14593836/6c94f164-04e4-11e6-8000-c0ed3dd33c43.png">
