@@ -44,9 +44,9 @@ You can enable/disable the plugin in Unity editor or from the command line.
 <img width="404" src="https://cloud.githubusercontent.com/assets/786644/18031143/985708a4-6c87-11e6-995a-69073b6eff6b.png">
 
 ## Android
-Working with Android is a bit tricky since Unity does not generate any intermediate projects (or at least no one uses this option). Toggling between **enabled** and **disabled** state will modify your project's `Plugins` directory.  
-- If **enabled**: the plugin source files would be imported into `Assets/Plugins/Android/LunarConsole` directory (you can safely add it into 'ignored' files in your version control system).  
-<img width="498" src="https://cloud.githubusercontent.com/assets/786644/14593837/6ca7c29e-04e4-11e6-9413-14714cd5a21c.png">
+Working with Android is a bit tricky since Unity does not generate any intermediate projects (or at least no one uses this option). Toggling between **enabled** and **disabled** state will modify the import settings of `Assets/LunarConsole/Editor/Android/lunar-console.aar` file.  
+- If **enabled** the AAR file would be included into the final APK.  
+<img width="675" src="https://cloud.githubusercontent.com/assets/786644/25650931/0acb5216-2f95-11e7-822c-bb77574e4837.png">
 
-- If **disabled**: the imported files will be automatically removed.  
-<img width="498" src="https://cloud.githubusercontent.com/assets/786644/14593836/6c94f164-04e4-11e6-8000-c0ed3dd33c43.png">
+- If **disabled** the AAR file would be excluded from the final APK.  
+<img width="675" src="https://cloud.githubusercontent.com/assets/786644/25650932/0ad2152e-2f95-11e7-98fb-b90009210a30.png">
