@@ -45,8 +45,8 @@ You can enable/disable the plugin in Unity editor or from the command line.
 
 ## Android
 Working with Android is a bit tricky since Unity does not generate any intermediate projects (or at least no one uses this option). Toggling between **enabled** and **disabled** state will modify the import settings of `Assets/LunarConsole/Editor/Android/lunar-console.aar` file.  
-- If **enabled** the AAR file would be included into the final APK.  
+- If **enabled**: the AAR file would be included into the final APK.  
 <img width="675" src="https://cloud.githubusercontent.com/assets/786644/25650931/0acb5216-2f95-11e7-822c-bb77574e4837.png">
 
-- If **disabled** the AAR file would be excluded from the final APK.  
+- If **disabled**: the AAR file would be excluded from the final APK.  
 <img width="675" src="https://cloud.githubusercontent.com/assets/786644/25650932/0ad2152e-2f95-11e7-98fb-b90009210a30.png">
