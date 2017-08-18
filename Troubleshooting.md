@@ -8,6 +8,7 @@
   - [FileNotFoundException: Could not load file or assembly 'GooglePlayServices' or one of its dependencies. The system cannot find the file specified](#filenotfoundexception-could-not-load-file-or-assembly-googleplayservices-or-one-of-its-dependencies-the-system-cannot-find-the-file-specified)
 - [iOS](#ios)
   - [\[Xcode\] 'Duplicate interface declaration for class' or 'Property has a previous declaration'](#xcode-duplicate-interface-declaration-for-class-or-property-has-a-previous-declaration)
+  - [\[Xcode\] 'Interface Builder could not open the document because it does not exist'](#xcode-interface-builder-could-not-open-the-document-because-it-does-not-exist)
 - [Unity Editor](#unity-editor)
   - [Unity Editor hangs or crashes after I add Lunar Mobile Console](#unity-editor-hangs-or-crashes-after-i-add-lunar-mobile-console)
 - [Unity Cloud Build](#unity-cloud-build)
@@ -59,6 +60,9 @@ This error message occurs when using [Google Play Games plugin for Unity](https:
 ### \[Xcode\] 'Duplicate interface declaration for class' or 'Property has a previous declaration'
 Remove the generated Xcode project and build iOS target again (or simply replace the project on export):    
 <img width="404" src="https://cloud.githubusercontent.com/assets/786644/18031143/985708a4-6c87-11e6-995a-69073b6eff6b.png">
+### \[Xcode\] 'Interface Builder could not open the document because it does not exist'
+Most likely to happen when you export Xcode project on one machine and move it to another machine for building (export on Windows and build on Mac).  
+**Solution**: add `LUNAR_CONSOLE_EXPORT_IOS_FILES` define to your project. For more information see [Platform custom #defines](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html)
 
 ## Unity Editor
 
