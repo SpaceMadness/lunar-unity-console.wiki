@@ -1,7 +1,7 @@
 ## Table of Contents
 - [Actions](#actions)
   - [Using actions API](#using-actions-api)
-  - [Using LunarConsoleActions component](#using-lunarconsoleactions-component)
+  - [Using LunarConsoleAction component](#using-lunarconsoleaction-component)
 - [Variables](#variables)
   - [Defining Variables](#defining-variables)
   - [Using Variables](#using-variables)
@@ -55,15 +55,24 @@ public class TestActions : MonoBehaviour
 ```
 <img width=320 src="https://cloud.githubusercontent.com/assets/786644/22536723/d2c78a10-e8b8-11e6-8219-c34619300486.PNG"/>
 
-### Using LunarConsoleActions component
+### Using LunarConsoleAction component
 
-- Select a ```GameObject``` from your scene and add ```Lunar Console Actions``` component to it:  
-<img width=231 src="https://cloud.githubusercontent.com/assets/786644/22051500/7c500fd4-dcf8-11e6-86ea-cba749fba65e.png" />
-
-- Use ```Add``` and ```Remove``` buttons to register and unregister actions:  
-<img width=339 src="https://cloud.githubusercontent.com/assets/786644/22051739/2629078a-dcfa-11e6-971a-f990110dddeb.png" />
-
-- Use ```Dont Destroy On Load``` checkbox to keep actions between scene loading
+- Select a `GameObject` from your scene and add `Lunar Console Action` component to it:  
+  <img width=231 src="https://user-images.githubusercontent.com/786644/29490449-7bf61654-84f1-11e7-9703-40c24d739c35.png" />  
+- Use `+` and `-` buttons to add and remove delegates:  
+  <img width=385 src="https://user-images.githubusercontent.com/786644/29490467-2d81b54a-84f2-11e7-8c70-086d232d7eb9.png" />  
+  The following delegate signatures are supported:  
+  - `public void DoSomething()`  
+  - `public void DoSomething(bool value)`  
+  - `public void DoSomething(int value)`  
+  - `public void DoSomething(float value)`  
+  - `public void DoSomething(string value)`  
+  - `public void DoSomething(UnityEngine.Object value)`  
+  - `public bool MyProperty { get; set; }`  
+  - `public int MyProperty { get; set; }`  
+  - `public float MyProperty { get; set; }`  
+  - `public string MyProperty { get; set; }`  
+  - `public UnityEngine.Object MyProperty { get; set; }`  
 
 ## Variables
 
