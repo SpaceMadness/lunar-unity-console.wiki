@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Before you start](#before-you-start)
 - [Android](#android)
+  - [java.lang.ClassNotFoundException: spacemadness.com.lunarconsole.console.ConsolePlugin](#javalangclassnotfoundexception-spacemadnesscomlunarconsoleconsoleconsoleplugin)
   - [Unable to merge android manifests](#unable-to-merge-android-manifests)
   - [Major version 52 is newer than 51, the highest major version supported by this compiler](#major-version-52-is-newer-than-51-the-highest-major-version-supported-by-this-compiler)
   - [Swipe gesture does not open the console on Android but works on iOS](#swipe-gesture-does-not-open-the-console-on-android-but-works-on-ios)
@@ -37,6 +38,9 @@ Add the following info when reporting an issue:
 - **iOS only**: Xcode version
 
 ## Android
+### java.lang.ClassNotFoundException: spacemadness.com.lunarconsole.console.ConsolePlugin
+Re-install the plugin.
+
 ### Unable to merge android manifests
 Search for all `AndroidManifest.xml` files in your Assets folder. Open these files and you need to have the same number for `minSdkVersion` and the same number for `targetSdkVersion` for all files.
 
