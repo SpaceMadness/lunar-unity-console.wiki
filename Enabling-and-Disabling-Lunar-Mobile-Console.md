@@ -18,9 +18,9 @@ You can enable/disable the plugin in Unity editor or from the command line.
 
 ### From Command line
 - To disable:  
-  ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsolePluginInternal.Installer.DisablePlugin```
+  ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsoleEditorInternal.Installer.DisablePlugin```
 - To enable:  
-  ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsolePluginInternal.Installer.EnablePlugin```
+  ```<UNITY_BIN_PATH>  -quit -batchmode  -executeMethod LunarConsoleEditorInternal.Installer.EnablePlugin```
 
 ```<UNITY_BIN_PATH>``` locations:
 - Mac OS X: ```/Applications/Unity/Unity.app/Contents/MacOS/Unity```
