@@ -86,6 +86,13 @@ It's recommended to keep all your config variables in a single file: `Scripts/Va
 ```
 using LunarConsolePlugin;
 
+public enum MyEnum
+{
+    One,
+    Two,
+    Three
+}
+
 [CVarContainer]
 public static class Variables
 {
@@ -93,6 +100,7 @@ public static class Variables
     public static readonly CVar myFloat = new CVar("My float value", 3.14f);
     public static readonly CVar myInt = new CVar("My integer value", 10);
     public static readonly CVar myString = new CVar("My string value", "Test");
+    public static readonly CEnumVar<MyEnum> myEnum = new CEnumVar<MyEnum>("My enum value", MyEnum.Two);
 }
 ```
 Result:  
