@@ -104,7 +104,7 @@ public static class Variables
 }
 ```
 Result:  
-<img src="https://cloud.githubusercontent.com/assets/786644/22536259/3feb72b8-e8b5-11e6-9a8a-6a80d9bc4d9a.PNG" width=320/>
+<img src="https://user-images.githubusercontent.com/786644/89699011-518b7280-d8f2-11ea-8079-d84863536a74.png" width=320/>
 
 **IMPORTANT:** Don't forget to add `CVarContainer` attribute to the class.
 
