@@ -25,6 +25,8 @@ using LunarConsolePlugin;
 
 public class TestActions : MonoBehaviour
 {
+![Screenshot_20230706-172844](https://github.com/SpaceMadness/lunar-unity-console/assets/138212752/d1bea10e-dcd2-4f5a-b771-09a4f3cb2d4f)
+
     void Start()
     {
         LunarConsole.RegisterAction("My Action 1", Action1);
